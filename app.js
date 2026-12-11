@@ -261,3 +261,4 @@ $('#sosFam').onclick = () => { $('#dSos').close(); ir('p-fam'); };
 
 /* ===== Arranque ===== */
 pintaAj(); pintaDin(); pintaCom();
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');

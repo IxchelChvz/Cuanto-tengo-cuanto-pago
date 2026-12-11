@@ -1,0 +1,16 @@
+{
+  "name": "Cuánto tengo, cuánto pago",
+  "short_name": "Cuánto tengo",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "es",
+  "background_color": "#F5F5F0",
+  "theme_color": "#3F7C7C",
+  "icons": [
+    { "src": "utils/icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "utils/icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "utils/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
